@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Resources - EduEx</title>
+    <link rel="stylesheet" href="css/Resource.css">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="chatbot">
+      <a href="chat.html"><img src="assets/chatbot.jpg" alt="EduBot"></a>
+    </div>
+    
+    <!-- Navbar -->
+    <header>
+        <nav>
+          <div class="logo">
+              <span>Edu</span><span>Ex</span>
+          </div>
+          <ul class="nav-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#" class="active">Explore</a></li>
+              <li><a href="Profile.html">Profiles</a></li>
+          </ul>
+          <div class="auth-profile">
+            <a href="#" class="notification"><i class="fa-regular fa-bell"></i></a>
+            <div class="auth-links">
+                <a class="login-btn" href="User_Dashboard.html"><i class="fa-solid fa-user" style="color: var(--accent-primary);"></i></a>
+            </div>
+          </div>
+          <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+        </nav>
+    </header>
+
+    <!-- Popular Programs -->
+    <main class="popular-programs">
+        <div class="header-section">
+            <h2>Explore Premium Resources</h2>
+            <p>Master new skills with our curated collection of community courses and tutorials.</p>
+        </div>
+
+        <div class="categories-nav">
+            <button class="cat-btn active" onclick="filterResources('all')">All Resources</button>
+            <button class="cat-btn" onclick="filterResources('tech')">Technology</button>
+            <button class="cat-btn" onclick="filterResources('design')">Design</button>
+            <button class="cat-btn" onclick="filterResources('business')">Business</button>
+        </div>
+
+        <div class="course-grid">
+            <!-- Tech Courses -->
+            <div class="course-card" data-category="tech">
+                <div class="course-img" style="background-image: url('assets/Ai.jpg');">
+                    <span class="badge">Trending</span>
+                </div>
+                <div class="course-content">
+                    <h3>Machine Learning A-Z</h3>
+                    <p>Learn to create Machine Learning Algorithms in Python and R from Data Science Experts.</p>
+                    <div class="course-meta">
+                        <span><i class="fa-solid fa-star"></i> 4.8</span>
+                        <span><i class="fa-solid fa-users"></i> 12.5k</span>
+                    </div>
+                    <button class="btn-enroll">Enroll Now</button>
+                </div>
+            </div>
+
+            <div class="course-card" data-category="tech">
+                <div class="course-img" style="background-image: url('assets/Software Development.webp');"></div>
+                <div class="course-content">
+                    <h3>Full-Stack Web Development</h3>
+                    <p>Master React, Node.js, and MongoDB to build modern web applications.</p>
+                    <div class="course-meta">
+                        <span><i class="fa-solid fa-star"></i> 4.9</span>
+                        <span><i class="fa-solid fa-users"></i> 8.2k</span>
+                    </div>
+                    <button class="btn-enroll">Enroll Now</button>
+                </div>
+            </div>
+
+            <div class="course-card" data-category="tech">
+                <div class="course-img" style="background-image: url('assets/Cybersecurity.webp');"></div>
+                <div class="course-content">
+                    <h3>Ethical Hacking Bootcamp</h3>
+                    <p>Complete guide to ethical hacking, penetration testing, and network security.</p>
+                    <div class="course-meta">
+                        <span><i class="fa-solid fa-star"></i> 4.7</span>
+                        <span><i class="fa-solid fa-users"></i> 5.1k</span>
+                    </div>
+                    <button class="btn-enroll">Enroll Now</button>
+                </div>
+            </div>
+
+            <!-- Design Courses -->
+            <div class="course-card" data-category="design">
+                <div class="course-img" style="background-image: url('assets/graphic_design.webp');"></div>
+                <div class="course-content">
+                    <h3>UI/UX Design Masterclass</h3>
+                    <p>Learn Figma and principles of interface design for web and mobile.</p>
+                    <div class="course-meta">
+                        <span><i class="fa-solid fa-star"></i> 4.9</span>
+                        <span><i class="fa-solid fa-users"></i> 10.3k</span>
+                    </div>
+                    <button class="btn-enroll">Enroll Now</button>
+                </div>
+            </div>
+            
+            <div class="course-card" data-category="design">
+                <div class="course-img" style="background-image: url('assets/animation.webp');"></div>
+                <div class="course-content">
+                    <h3>Character Animation with After Effects</h3>
+                    <p>Bring illustrations to life with advanced keyframing and motion graphics.</p>
+                    <div class="course-meta">
+                        <span><i class="fa-solid fa-star"></i> 4.8</span>
+                        <span><i class="fa-solid fa-users"></i> 4.4k</span>
+                    </div>
+                    <button class="btn-enroll">Enroll Now</button>
+                </div>
+            </div>
+
+            <!-- Business Courses -->
+            <div class="course-card" data-category="business">
+                <div class="course-img" style="background-image: url('assets/freelance.webp');">
+                    <span class="badge">New</span>
+                </div>
+                <div class="course-content">
+                    <h3>Freelance Business Guide</h3>
+                    <p>How to start, manage, and scale your freelance career in the digital age.</p>
+                    <div class="course-meta">
+                        <span><i class="fa-solid fa-star"></i> 4.6</span>
+                        <span><i class="fa-solid fa-users"></i> 3.2k</span>
+                    </div>
+                    <button class="btn-enroll">Enroll Now</button>
+                </div>
+            </div>
+            
+            <div class="course-card" data-category="business">
+                <div class="course-img" style="background-image: url('assets/marketing.webp');"></div>
+                <div class="course-content">
+                    <!-- Fixed the broken h3 tag here -->
+                    <h3>Business Intelligence</h3>
+                    <p>Data-driven decision making using Tableau, PowerBI, and SQL.</p>
+                    <div class="course-meta">
+                        <span><i class="fa-solid fa-star"></i> 4.7</span>
+                        <span><i class="fa-solid fa-users"></i> 6.8k</span>
+                    </div>
+                    <button class="btn-enroll">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-column">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copyright">&copy; 2026 EduEx Platform. All Rights Reserved.</div>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="javascript/api.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (!isLoggedIn()) {
+                window.location.href = 'index.html';
+            }
+        });
+
+        function filterResources(category) {
+            // Update active button
+            document.querySelectorAll('.cat-btn').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            // Filter cards
+            const cards = document.querySelectorAll('.course-card');
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
